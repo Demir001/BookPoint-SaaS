@@ -1,7 +1,5 @@
 # BookPoint - Ultimate Multi-Tenant SaaS Booking Platform
 
-![BookPoint Banner](https://via.placeholder.com/1200x400?text=BookPoint+SaaS)
-
 **BookPoint** is a premium, production-ready SaaS solution for booking and scheduling. Built with Laravel 11, FilamentPHP v3, and Livewire 3, it offers a robust multi-tenant architecture perfect for launching your own booking business (like Calendly or Fresha).
 
 ## 🚀 Key Features
